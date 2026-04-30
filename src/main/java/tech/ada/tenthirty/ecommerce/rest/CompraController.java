@@ -25,7 +25,7 @@ import tech.ada.tenthirty.ecommerce.services.RealizarCompraService;
 import java.time.LocalDateTime;
 
 @RestController
-@RequestMapping(name = "/compra")
+@RequestMapping(value = "/compra")
 @RequiredArgsConstructor
 @Slf4j
 public class CompraController {

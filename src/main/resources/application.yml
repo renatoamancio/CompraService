@@ -1,7 +1,7 @@
 server:
   servlet:
     context-path: /
-  port: 9080
+  port: 9090
   compression:
     mime-types:
       - application/json
